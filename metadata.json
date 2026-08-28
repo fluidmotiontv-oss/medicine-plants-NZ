@@ -1,0 +1,6 @@
+{
+  "name": "Aotearoa Botanical Chemistry Codex",
+  "description": "Interactive educational codex decoding native New Zealand trees into their organic chemical structures, medicinal compounds, and rongoā application profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
